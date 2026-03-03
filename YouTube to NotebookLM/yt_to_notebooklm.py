@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# -*- coding: utf-8 -*-
 """
 YouTube to NotebookLM Integration Script
 Searches YouTube, adds videos to NotebookLM, and generates content.
@@ -8,8 +9,14 @@ import subprocess
 import json
 import sys
 import re
+import io
 from datetime import datetime, timedelta
 from pathlib import Path
+
+# Fix Windows console encoding for Unicode characters
+if sys.platform == 'win32':
+    sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
+    sys.stderr = io.TextIOWrapper(sys.stderr.buffer, encoding='utf-8', errors='replace')
 
 def parse_args(args):
     """Parse command line arguments"""
@@ -149,40 +156,48 @@ def search_youtube(query, count=5, months=6, no_date_filter=False):
 
 def create_notebooklm_notebook(title):
     """Create a new NotebookLM notebook"""
-    cmd = ["notebooklm", "create", f'"{title}"', "--json"]
+    cmd = ["notebooklm", "create", title, "--json"]
     try:
         result = subprocess.run(
             cmd,
             capture_output=True,
             text=True,
-            shell=True
+            shell=False
         )
         
         if result.returncode != 0:
             return {"error": f"Failed to create notebook: {result.stderr}"}
         
-        # Parse JSON output
+        # Parse JSON output - NotebookLM returns nested structure
         try:
             output = json.loads(result.stdout.strip())
-            return {"notebook_id": output.get("id"), "title": output.get("title")}
-        except json.JSONDecodeError:
-            # Try to extract ID from output
+            # Handle nested structure: {"notebook": {"id": "...", "title": "..."}}
+            if "notebook" in output:
+                notebook_data = output["notebook"]
+                return {"notebook_id": notebook_data.get("id"), "title": notebook_data.get("title", title)}
+            # Handle flat structure: {"id": "...", "title": "..."}
+            elif "id" in output:
+                return {"notebook_id": output.get("id"), "title": output.get("title", title)}
+            else:
+                return {"error": "Unexpected JSON structure in notebook creation output"}
+        except json.JSONDecodeError as e:
+            # Try to extract ID from output using regex
             match = re.search(r'"id"\s*:\s*"([^"]+)"', result.stdout)
             if match:
                 return {"notebook_id": match.group(1), "title": title}
-            return {"error": "Could not parse notebook ID from output"}
+            return {"error": f"Could not parse notebook ID from output: {str(e)}"}
     except Exception as e:
         return {"error": f"Error creating notebook: {str(e)}"}
 
 def add_youtube_source(notebook_id, video_url):
     """Add a YouTube video as a source to NotebookLM"""
-    cmd = ["notebooklm", "source", "add", f'"{video_url}"', "-n", notebook_id, "--json"]
+    cmd = ["notebooklm", "source", "add", video_url, "-n", notebook_id, "--json"]
     try:
         result = subprocess.run(
             cmd,
             capture_output=True,
             text=True,
-            shell=True
+            shell=False
         )
         
         if result.returncode != 0:
@@ -190,13 +205,28 @@ def add_youtube_source(notebook_id, video_url):
         
         try:
             output = json.loads(result.stdout.strip())
+            # Handle nested structure: {"source": {"source_id": "...", ...}}
+            if "source" in output:
+                source_data = output["source"]
+                return {
+                    "source_id": source_data.get("source_id") or source_data.get("id"),
+                    "title": source_data.get("title"),
+                    "status": source_data.get("status", "processing")
+                }
+            # Handle flat structure
             return {
-                "source_id": output.get("source_id"),
+                "source_id": output.get("source_id") or output.get("id"),
                 "title": output.get("title"),
                 "status": output.get("status", "processing")
             }
-        except json.JSONDecodeError:
-            return {"error": "Could not parse source ID from output"}
+        except json.JSONDecodeError as e:
+            # Try to extract source_id from output
+            match = re.search(r'"source_id"\s*:\s*"([^"]+)"', result.stdout)
+            if not match:
+                match = re.search(r'"id"\s*:\s*"([^"]+)"', result.stdout)
+            if match:
+                return {"source_id": match.group(1), "title": "Unknown", "status": "processing"}
+            return {"error": f"Could not parse source ID from output: {str(e)}"}
     except Exception as e:
         return {"error": f"Error adding source: {str(e)}"}
 

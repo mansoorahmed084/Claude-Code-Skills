@@ -96,6 +96,8 @@ See individual skill documentation for detailed installation steps.
 
 ## 🎯 Usage
 
+### Using in Claude Code
+
 Once installed, simply use the slash command in Claude Code:
 
 ```
@@ -104,6 +106,116 @@ Once installed, simply use the slash command in Claude Code:
 ```
 
 Each skill supports various options and flags. Check the individual skill documentation for details.
+
+### Using from Command Line
+
+All skills can also be used directly from the command line without Claude Code. This is useful for:
+- Automation scripts
+- CI/CD pipelines
+- Direct terminal access
+- Integration with other tools
+
+#### YouTube Search
+
+Run the script directly:
+
+```bash
+cd "Claude Code Skills/YouTube Search"
+python yt_search.py "your search query" [options]
+```
+
+**Examples:**
+```bash
+# Basic search
+python yt_search.py "Claude Code Skills"
+
+# With options
+python yt_search.py "AI agents" --count 10 --months 3
+
+# No date filter
+python yt_search.py "machine learning" --no-date-filter
+```
+
+**Options:**
+- `--count N` - Number of results (default: 20)
+- `--months N` - Filter by last N months (default: 6)
+- `--no-date-filter` - Show all results regardless of date
+
+#### YouTube to NotebookLM
+
+Run the integrated workflow:
+
+```bash
+cd "Claude Code Skills/YouTube to NotebookLM"
+python yt_to_notebooklm.py "your query" [options]
+```
+
+**Prerequisites:**
+```bash
+# Install dependencies
+pip install yt-dlp notebooklm-py "notebooklm-py[browser]"
+playwright install chromium
+
+# Authenticate with NotebookLM (one-time)
+notebooklm login
+```
+
+**Examples:**
+```bash
+# Search, add videos, and generate infographic
+python yt_to_notebooklm.py "Claude Code Skills" \
+  --count 10 \
+  --notebook "Top Claude Code Skills Analysis" \
+  --generate infographic \
+  --orientation landscape \
+  --detail detailed \
+  --output ./claude-skills-infographic.png
+
+# Generate audio/podcast
+python yt_to_notebooklm.py "python tutorials" \
+  --count 5 \
+  --generate audio \
+  --format deep-dive \
+  --output ./podcast.mp3
+
+# Generate quiz
+python yt_to_notebooklm.py "react hooks" \
+  --generate quiz \
+  --difficulty hard \
+  --output ./quiz.json
+```
+
+**Complete Workflow Example:**
+```bash
+# 1. Search YouTube for trending videos
+python yt_to_notebooklm.py "Claude Code Skills" \
+  --count 10 \
+  --notebook "Top Claude Code Skills Analysis" \
+  --generate infographic \
+  --orientation landscape \
+  --detail detailed \
+  --output "C:\temp\AI\claude-skills-infographic.png"
+```
+
+This single command will:
+1. ✅ Search YouTube for 10 videos
+2. ✅ Create a NotebookLM notebook
+3. ✅ Add all videos as sources
+4. ✅ Wait for sources to process
+5. ✅ Generate an infographic
+6. ✅ Download it to the specified path
+
+**Options:**
+- `--count N` - Number of videos to add (default: 5)
+- `--months N` - Filter videos by date (default: 6)
+- `--no-date-filter` - Show all videos
+- `--notebook TITLE` - Custom notebook title
+- `--generate TYPE` - Generate: `infographic`, `audio`, `video`, `quiz`, `flashcards`, `slide-deck`, `mind-map`, `data-table`, `report`
+- `--output PATH` - Output path for generated content
+- `--style STYLE` - Video style (for video generation)
+- `--orientation ORIENT` - Infographic orientation: `landscape`, `portrait`, `square`
+- `--difficulty LEVEL` - Quiz/flashcard difficulty: `easy`, `medium`, `hard`
+- `--quantity AMOUNT` - Quiz/flashcard quantity: `fewer`, `standard`, `more`
 
 ## 📁 Repository Structure
 

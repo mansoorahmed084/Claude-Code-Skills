@@ -180,7 +180,11 @@ def main():
         sys.exit(1)
     
     # Format output
-    print(f"\n📺 YouTube Search Results for: '{result['query']}'")
+    import io
+    # Set UTF-8 encoding for Windows console
+    if sys.platform == 'win32':
+        sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
+    print(f"\nYouTube Search Results for: '{result['query']}'")
     print(f"Found {result['count']} video(s)\n")
     print("=" * 80)
     

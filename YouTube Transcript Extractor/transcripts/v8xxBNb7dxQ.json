@@ -1,0 +1,716 @@
+{
+  "success": true,
+  "video_id": "v8xxBNb7dxQ",
+  "url": "https://www.youtube.com/watch?v=v8xxBNb7dxQ",
+  "transcript": [
+    {
+      "text": "How does clot code actually work under",
+      "start": 0.4,
+      "duration": 4.48
+    },
+    {
+      "text": "the hood? In this video, we'll break",
+      "start": 2.72,
+      "duration": 4.559
+    },
+    {
+      "text": "down the agentic loop, the five built-in",
+      "start": 4.88,
+      "duration": 4.0
+    },
+    {
+      "text": "tool categories, and the safety features",
+      "start": 7.279,
+      "duration": 4.721
+    },
+    {
+      "text": "that keep you in control. Let's go. You",
+      "start": 8.88,
+      "duration": 6.16
+    },
+    {
+      "text": "type one sentence into your terminal.",
+      "start": 12.0,
+      "duration": 5.52
+    },
+    {
+      "text": "Seconds later, Claude Code has read 12",
+      "start": 15.04,
+      "duration": 4.96
+    },
+    {
+      "text": "files, edited four, and fixed your",
+      "start": 17.52,
+      "duration": 4.96
+    },
+    {
+      "text": "failing tests, all without you touching",
+      "start": 20.0,
+      "duration": 4.72
+    },
+    {
+      "text": "a thing. But what actually happened",
+      "start": 22.48,
+      "duration": 4.799
+    },
+    {
+      "text": "between your prompt and that result?",
+      "start": 24.72,
+      "duration": 5.36
+    },
+    {
+      "text": "Under the hood, it's an agentic loop, a",
+      "start": 27.279,
+      "duration": 4.8
+    },
+    {
+      "text": "system of tools, verification, and",
+      "start": 30.08,
+      "duration": 4.24
+    },
+    {
+      "text": "memory. And once you understand that",
+      "start": 32.079,
+      "duration": 4.401
+    },
+    {
+      "text": "system, your results get dramatically",
+      "start": 34.32,
+      "duration": 5.12
+    },
+    {
+      "text": "better. Clot code is an agentic",
+      "start": 36.48,
+      "duration": 5.44
+    },
+    {
+      "text": "assistant that lives in your terminal,",
+      "start": 39.44,
+      "duration": 5.279
+    },
+    {
+      "text": "not just suggestions, actual action. It",
+      "start": 41.92,
+      "duration": 5.28
+    },
+    {
+      "text": "reads your code, edits files, runs",
+      "start": 44.719,
+      "duration": 5.041
+    },
+    {
+      "text": "commands, and checks its own work. Think",
+      "start": 47.2,
+      "duration": 5.12
+    },
+    {
+      "text": "of it as a capable colleague sitting in",
+      "start": 49.76,
+      "duration": 5.04
+    },
+    {
+      "text": "your terminal ready to take on entire",
+      "start": 52.32,
+      "duration": 5.12
+    },
+    {
+      "text": "tasks from start to finish. Let's see",
+      "start": 54.8,
+      "duration": 5.279
+    },
+    {
+      "text": "exactly how it works. Everything Clot",
+      "start": 57.44,
+      "duration": 5.2
+    },
+    {
+      "text": "Code does follows the agentic loop.",
+      "start": 60.079,
+      "duration": 5.04
+    },
+    {
+      "text": "Three phases running continuously until",
+      "start": 62.64,
+      "duration": 4.72
+    },
+    {
+      "text": "the job is done.",
+      "start": 65.119,
+      "duration": 6.081
+    },
+    {
+      "text": "Phase one, gather context. Clot reads",
+      "start": 67.36,
+      "duration": 6.16
+    },
+    {
+      "text": "files, searches your code base, and",
+      "start": 71.2,
+      "duration": 4.56
+    },
+    {
+      "text": "builds understanding of the problem.",
+      "start": 73.52,
+      "duration": 5.84
+    },
+    {
+      "text": "Phase two, take action. It edits code,",
+      "start": 75.76,
+      "duration": 6.48
+    },
+    {
+      "text": "runs shell commands, installs packages,",
+      "start": 79.36,
+      "duration": 5.92
+    },
+    {
+      "text": "whatever the task requires. Phase three,",
+      "start": 82.24,
+      "duration": 5.68
+    },
+    {
+      "text": "verify results. It runs your tests,",
+      "start": 85.28,
+      "duration": 4.72
+    },
+    {
+      "text": "checks the output, and confirms the fix",
+      "start": 87.92,
+      "duration": 5.199
+    },
+    {
+      "text": "actually works. Then it loops back. Each",
+      "start": 90.0,
+      "duration": 5.92
+    },
+    {
+      "text": "step feeds into the next. If the tests",
+      "start": 93.119,
+      "duration": 5.68
+    },
+    {
+      "text": "fail, it reads the errors, adjusts the",
+      "start": 95.92,
+      "duration": 5.36
+    },
+    {
+      "text": "code, and tries again. And here's the",
+      "start": 98.799,
+      "duration": 6.32
+    },
+    {
+      "text": "key. You're always in the loop, too. You",
+      "start": 101.28,
+      "duration": 5.44
+    },
+    {
+      "text": "can interrupt at any point to steer",
+      "start": 105.119,
+      "duration": 3.68
+    },
+    {
+      "text": "claude in a different direction. It",
+      "start": 106.72,
+      "duration": 4.56
+    },
+    {
+      "text": "works autonomously but stays responsive",
+      "start": 108.799,
+      "duration": 5.121
+    },
+    {
+      "text": "to your input. The agentic loop is",
+      "start": 111.28,
+      "duration": 5.04
+    },
+    {
+      "text": "powered by two ingredients. Models",
+      "start": 113.92,
+      "duration": 5.12
+    },
+    {
+      "text": "handle the reasoning. Claude reads your",
+      "start": 116.32,
+      "duration": 4.799
+    },
+    {
+      "text": "code, understands how components",
+      "start": 119.04,
+      "duration": 4.399
+    },
+    {
+      "text": "connect, and figures out what needs to",
+      "start": 121.119,
+      "duration": 4.64
+    },
+    {
+      "text": "change. But reasoning alone isn't",
+      "start": 123.439,
+      "duration": 5.281
+    },
+    {
+      "text": "enough. Tools provide the action or by",
+      "start": 125.759,
+      "duration": 5.12
+    },
+    {
+      "text": "reading files, editing code, running",
+      "start": 128.72,
+      "duration": 4.72
+    },
+    {
+      "text": "commands, searching the web. Without",
+      "start": 130.879,
+      "duration": 5.36
+    },
+    {
+      "text": "tools, Claude is just a text generator.",
+      "start": 133.44,
+      "duration": 5.439
+    },
+    {
+      "text": "With tools, it becomes a true agent.",
+      "start": 136.239,
+      "duration": 4.561
+    },
+    {
+      "text": "Claude comes with five categories of",
+      "start": 138.879,
+      "duration": 5.201
+    },
+    {
+      "text": "built-in tools. File operations. Read,",
+      "start": 140.8,
+      "duration": 5.439
+    },
+    {
+      "text": "edit, create, and rename files across",
+      "start": 144.08,
+      "duration": 5.12
+    },
+    {
+      "text": "your project. Search. Find files by",
+      "start": 146.239,
+      "duration": 5.36
+    },
+    {
+      "text": "pattern. Search content with rejects.",
+      "start": 149.2,
+      "duration": 5.2
+    },
+    {
+      "text": "Explore entire code bases. Execution.",
+      "start": 151.599,
+      "duration": 5.041
+    },
+    {
+      "text": "Run shell commands. Start servers.",
+      "start": 154.4,
+      "duration": 5.119
+    },
+    {
+      "text": "Execute tests. Use Git Web. Search the",
+      "start": 156.64,
+      "duration": 5.44
+    },
+    {
+      "text": "web. Fetch documentation. Look up error",
+      "start": 159.519,
+      "duration": 5.761
+    },
+    {
+      "text": "messages and code intelligence. See type",
+      "start": 162.08,
+      "duration": 5.6
+    },
+    {
+      "text": "errors after edits. Jump to definitions.",
+      "start": 165.28,
+      "duration": 5.92
+    },
+    {
+      "text": "Find references across your code. So do",
+      "start": 167.68,
+      "duration": 6.24
+    },
+    {
+      "text": "here's what makes this powerful.",
+      "start": 171.2,
+      "duration": 5.039
+    },
+    {
+      "text": "When you say fix the failing tests,",
+      "start": 173.92,
+      "duration": 4.0
+    },
+    {
+      "text": "Claude chains these tools together",
+      "start": 176.239,
+      "duration": 4.321
+    },
+    {
+      "text": "automatically. Run the tests, read the",
+      "start": 177.92,
+      "duration": 4.959
+    },
+    {
+      "text": "errors, find the source files, edit the",
+      "start": 180.56,
+      "duration": 5.759
+    },
+    {
+      "text": "fix, run the tests again. Six steps.",
+      "start": 182.879,
+      "duration": 6.161
+    },
+    {
+      "text": "Zero manual intervention. When you run",
+      "start": 186.319,
+      "duration": 5.361
+    },
+    {
+      "text": "claude in a directory, it gets access to",
+      "start": 189.04,
+      "duration": 4.88
+    },
+    {
+      "text": "everything you'd need. Your entire",
+      "start": 191.68,
+      "duration": 5.12
+    },
+    {
+      "text": "project files and subdirectories. Your",
+      "start": 193.92,
+      "duration": 6.0
+    },
+    {
+      "text": "terminal, any command you can run claude",
+      "start": 196.8,
+      "duration": 6.32
+    },
+    {
+      "text": "can run too. your get state, the current",
+      "start": 199.92,
+      "duration": 5.52
+    },
+    {
+      "text": "branch, uncommitted changes, recent",
+      "start": 203.12,
+      "duration": 5.44
+    },
+    {
+      "text": "history, your claude.mmd file,",
+      "start": 205.44,
+      "duration": 4.879
+    },
+    {
+      "text": "persistent project instructions that",
+      "start": 208.56,
+      "duration": 4.08
+    },
+    {
+      "text": "Claude reads every session, and any",
+      "start": 210.319,
+      "duration": 5.361
+    },
+    {
+      "text": "extensions you configure, MCP servers",
+      "start": 212.64,
+      "duration": 5.04
+    },
+    {
+      "text": "for external services, skills for",
+      "start": 215.68,
+      "duration": 4.32
+    },
+    {
+      "text": "workflows, and sub agents for delegated",
+      "start": 217.68,
+      "duration": 5.279
+    },
+    {
+      "text": "tasks. Every conversation with clot code",
+      "start": 220.0,
+      "duration": 5.92
+    },
+    {
+      "text": "is a session saved locally. But here's",
+      "start": 222.959,
+      "duration": 5.2
+    },
+    {
+      "text": "an important detail. Sessions are",
+      "start": 225.92,
+      "duration": 4.399
+    },
+    {
+      "text": "independent. Each new session starts",
+      "start": 228.159,
+      "duration": 4.401
+    },
+    {
+      "text": "fresh without history from previous",
+      "start": 230.319,
+      "duration": 6.081
+    },
+    {
+      "text": "ones. To pick up where you left off, use",
+      "start": 232.56,
+      "duration": 6.319
+    },
+    {
+      "text": "continue. It resumes the same session",
+      "start": 236.4,
+      "duration": 5.919
+    },
+    {
+      "text": "appending new messages. Or use fork",
+      "start": 238.879,
+      "duration": 5.201
+    },
+    {
+      "text": "session to branch off and try a",
+      "start": 242.319,
+      "duration": 3.521
+    },
+    {
+      "text": "different approach without affecting the",
+      "start": 244.08,
+      "duration": 4.4
+    },
+    {
+      "text": "original. For parallel work, use git",
+      "start": 245.84,
+      "duration": 5.2
+    },
+    {
+      "text": "work trees. Each work tree gets its own",
+      "start": 248.48,
+      "duration": 5.44
+    },
+    {
+      "text": "directory and its own session. And for",
+      "start": 251.04,
+      "duration": 4.479
+    },
+    {
+      "text": "knowledge that should persist across",
+      "start": 253.92,
+      "duration": 4.64
+    },
+    {
+      "text": "sessions, put it in claude.md.",
+      "start": 255.519,
+      "duration": 5.201
+    },
+    {
+      "text": "Claude has two safety mechanisms to keep",
+      "start": 258.56,
+      "duration": 5.6
+    },
+    {
+      "text": "you in control. First checkpoints.",
+      "start": 260.72,
+      "duration": 6.08
+    },
+    {
+      "text": "Before CLA edits any file, it snapshots",
+      "start": 264.16,
+      "duration": 4.72
+    },
+    {
+      "text": "the current contents. If something goes",
+      "start": 266.8,
+      "duration": 4.8
+    },
+    {
+      "text": "wrong, press escape twice to rewind to a",
+      "start": 268.88,
+      "duration": 4.72
+    },
+    {
+      "text": "previous state. Every change is",
+      "start": 271.6,
+      "duration": 4.0
+    },
+    {
+      "text": "reversible.",
+      "start": 273.6,
+      "duration": 4.8
+    },
+    {
+      "text": "Second, permissions.",
+      "start": 275.6,
+      "duration": 4.8
+    },
+    {
+      "text": "Press shift plus tab to cycle through",
+      "start": 278.4,
+      "duration": 4.799
+    },
+    {
+      "text": "four modes. Default mode asks before",
+      "start": 280.4,
+      "duration": 5.28
+    },
+    {
+      "text": "file edits and shell commands. Auto",
+      "start": 283.199,
+      "duration": 4.801
+    },
+    {
+      "text": "accept edits trusts file changes but",
+      "start": 285.68,
+      "duration": 4.959
+    },
+    {
+      "text": "still asks for commands. Plan mode is",
+      "start": 288.0,
+      "duration": 4.639
+    },
+    {
+      "text": "read only. Claude explores and plans",
+      "start": 290.639,
+      "duration": 4.481
+    },
+    {
+      "text": "without making changes and delegate mode",
+      "start": 292.639,
+      "duration": 4.961
+    },
+    {
+      "text": "coordinates work through agent teams.",
+      "start": 295.12,
+      "duration": 4.48
+    },
+    {
+      "text": "Five tips to get dramatically better",
+      "start": 297.6,
+      "duration": 4.879
+    },
+    {
+      "text": "results from claude code. One, be",
+      "start": 299.6,
+      "duration": 5.44
+    },
+    {
+      "text": "specific upfront. Reference files",
+      "start": 302.479,
+      "duration": 4.72
+    },
+    {
+      "text": "mention constraints. Point to example",
+      "start": 305.04,
+      "duration": 5.28
+    },
+    {
+      "text": "patterns. Specific prompts often succeed",
+      "start": 307.199,
+      "duration": 6.401
+    },
+    {
+      "text": "on the first attempt. Two, give Claude",
+      "start": 310.32,
+      "duration": 5.28
+    },
+    {
+      "text": "something to verify against. Include",
+      "start": 313.6,
+      "duration": 3.92
+    },
+    {
+      "text": "test cases or define the expected",
+      "start": 315.6,
+      "duration": 4.56
+    },
+    {
+      "text": "output. Three, explore before",
+      "start": 317.52,
+      "duration": 5.28
+    },
+    {
+      "text": "implementing. Use plan mode to analyze",
+      "start": 320.16,
+      "duration": 5.92
+    },
+    {
+      "text": "first, then implement. Four, delegate,",
+      "start": 322.8,
+      "duration": 5.28
+    },
+    {
+      "text": "don't dictate. Give context and",
+      "start": 326.08,
+      "duration": 4.0
+    },
+    {
+      "text": "direction, then trust Claude to figure",
+      "start": 328.08,
+      "duration": 4.399
+    },
+    {
+      "text": "out the details. Five, it's a",
+      "start": 330.08,
+      "duration": 4.72
+    },
+    {
+      "text": "conversation. If the first attempt isn't",
+      "start": 332.479,
+      "duration": 4.56
+    },
+    {
+      "text": "right, iterate. You don't have to start",
+      "start": 334.8,
+      "duration": 4.88
+    },
+    {
+      "text": "over. Now you understand how cloud code",
+      "start": 337.039,
+      "duration": 5.281
+    },
+    {
+      "text": "actually works. The agentic loop, the",
+      "start": 339.68,
+      "duration": 4.72
+    },
+    {
+      "text": "tools, the safety net. Full",
+      "start": 342.32,
+      "duration": 3.68
+    },
+    {
+      "text": "documentation is linked in the",
+      "start": 344.4,
+      "duration": 3.84
+    },
+    {
+      "text": "description below. If this helped you",
+      "start": 346.0,
+      "duration": 4.16
+    },
+    {
+      "text": "understand claude code better, hit",
+      "start": 348.24,
+      "duration": 4.08
+    },
+    {
+      "text": "subscribe for more deep dives into AI",
+      "start": 350.16,
+      "duration": 4.72
+    },
+    {
+      "text": "powered development. See you in the next",
+      "start": 352.32,
+      "duration": 5.56
+    },
+    {
+      "text": "one.",
+      "start": 354.88,
+      "duration": 3.0
+    }
+  ],
+  "text": "How does clot code actually work under the hood? In this video, we'll break down the agentic loop, the five built-in tool categories, and the safety features that keep you in control. Let's go. You type one sentence into your terminal. Seconds later, Claude Code has read 12 files, edited four, and fixed your failing tests, all without you touching a thing. But what actually happened between your prompt and that result? Under the hood, it's an agentic loop, a system of tools, verification, and memory. And once you understand that system, your results get dramatically better. Clot code is an agentic assistant that lives in your terminal, not just suggestions, actual action. It reads your code, edits files, runs commands, and checks its own work. Think of it as a capable colleague sitting in your terminal ready to take on entire tasks from start to finish. Let's see exactly how it works. Everything Clot Code does follows the agentic loop. Three phases running continuously until the job is done. Phase one, gather context. Clot reads files, searches your code base, and builds understanding of the problem. Phase two, take action. It edits code, runs shell commands, installs packages, whatever the task requires. Phase three, verify results. It runs your tests, checks the output, and confirms the fix actually works. Then it loops back. Each step feeds into the next. If the tests fail, it reads the errors, adjusts the code, and tries again. And here's the key. You're always in the loop, too. You can interrupt at any point to steer claude in a different direction. It works autonomously but stays responsive to your input. The agentic loop is powered by two ingredients. Models handle the reasoning. Claude reads your code, understands how components connect, and figures out what needs to change. But reasoning alone isn't enough. Tools provide the action or by reading files, editing code, running commands, searching the web. Without tools, Claude is just a text generator. With tools, it becomes a true agent. Claude comes with five categories of built-in tools. File operations. Read, edit, create, and rename files across your project. Search. Find files by pattern. Search content with rejects. Explore entire code bases. Execution. Run shell commands. Start servers. Execute tests. Use Git Web. Search the web. Fetch documentation. Look up error messages and code intelligence. See type errors after edits. Jump to definitions. Find references across your code. So do here's what makes this powerful. When you say fix the failing tests, Claude chains these tools together automatically. Run the tests, read the errors, find the source files, edit the fix, run the tests again. Six steps. Zero manual intervention. When you run claude in a directory, it gets access to everything you'd need. Your entire project files and subdirectories. Your terminal, any command you can run claude can run too. your get state, the current branch, uncommitted changes, recent history, your claude.mmd file, persistent project instructions that Claude reads every session, and any extensions you configure, MCP servers for external services, skills for workflows, and sub agents for delegated tasks. Every conversation with clot code is a session saved locally. But here's an important detail. Sessions are independent. Each new session starts fresh without history from previous ones. To pick up where you left off, use continue. It resumes the same session appending new messages. Or use fork session to branch off and try a different approach without affecting the original. For parallel work, use git work trees. Each work tree gets its own directory and its own session. And for knowledge that should persist across sessions, put it in claude.md. Claude has two safety mechanisms to keep you in control. First checkpoints. Before CLA edits any file, it snapshots the current contents. If something goes wrong, press escape twice to rewind to a previous state. Every change is reversible. Second, permissions. Press shift plus tab to cycle through four modes. Default mode asks before file edits and shell commands. Auto accept edits trusts file changes but still asks for commands. Plan mode is read only. Claude explores and plans without making changes and delegate mode coordinates work through agent teams. Five tips to get dramatically better results from claude code. One, be specific upfront. Reference files mention constraints. Point to example patterns. Specific prompts often succeed on the first attempt. Two, give Claude something to verify against. Include test cases or define the expected output. Three, explore before implementing. Use plan mode to analyze first, then implement. Four, delegate, don't dictate. Give context and direction, then trust Claude to figure out the details. Five, it's a conversation. If the first attempt isn't right, iterate. You don't have to start over. Now you understand how cloud code actually works. The agentic loop, the tools, the safety net. Full documentation is linked in the description below. If this helped you understand claude code better, hit subscribe for more deep dives into AI powered development. See you in the next one.",
+  "word_count": 838,
+  "entry_count": 141,
+  "time_taken": 1.54
+}

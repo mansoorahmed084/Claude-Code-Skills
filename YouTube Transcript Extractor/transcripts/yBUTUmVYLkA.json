@@ -1,0 +1,676 @@
+{
+  "success": true,
+  "video_id": "yBUTUmVYLkA",
+  "url": "https://www.youtube.com/watch?v=yBUTUmVYLkA",
+  "transcript": [
+    {
+      "text": "Eight workflows. Explore code bases.",
+      "start": 0.4,
+      "duration": 4.48
+    },
+    {
+      "text": "Squash [music] bugs. Chip PRs in",
+      "start": 2.96,
+      "duration": 4.48
+    },
+    {
+      "text": "seconds. Automate with pipes. Manage",
+      "start": 4.88,
+      "duration": 4.4
+    },
+    {
+      "text": "context like [music] a pro. This is how",
+      "start": 7.44,
+      "duration": 3.76
+    },
+    {
+      "text": "power users actually work with clawed",
+      "start": 9.28,
+      "duration": 5.439
+    },
+    {
+      "text": "code. You just joined a new team. 50,000",
+      "start": 11.2,
+      "duration": 5.6
+    },
+    {
+      "text": "lines of code. You don't know where",
+      "start": 14.719,
+      "duration": 4.161
+    },
+    {
+      "text": "anything is. [music] The architecture",
+      "start": 16.8,
+      "duration": 4.479
+    },
+    {
+      "text": "dogs are 6 months still. Your onboarding",
+      "start": 18.88,
+      "duration": 4.639
+    },
+    {
+      "text": "buddy is on vacation. [music] But what",
+      "start": 21.279,
+      "duration": 4.721
+    },
+    {
+      "text": "if you could understand any code base in",
+      "start": 23.519,
+      "duration": 5.361
+    },
+    {
+      "text": "5 minutes? Not by reading docs. Not by",
+      "start": 26.0,
+      "duration": 4.56
+    },
+    {
+      "text": "asking teammates, by having a",
+      "start": 28.88,
+      "duration": 3.679
+    },
+    {
+      "text": "conversation. [music] Here are eight",
+      "start": 30.56,
+      "duration": 4.72
+    },
+    {
+      "text": "workflows that change everything.",
+      "start": 32.559,
+      "duration": 4.721
+    },
+    {
+      "text": "Workflow one, exploring [music] code",
+      "start": 35.28,
+      "duration": 5.84
+    },
+    {
+      "text": "bases. Start broad, then go deep. Ask",
+      "start": 37.28,
+      "duration": 6.16
+    },
+    {
+      "text": "Claude for an overview. It reads your",
+      "start": 41.12,
+      "duration": 3.92
+    },
+    {
+      "text": "files, maps [music] the structure, and",
+      "start": 43.44,
+      "duration": 3.84
+    },
+    {
+      "text": "gives you the big picture in seconds,",
+      "start": 45.04,
+      "duration": 4.8
+    },
+    {
+      "text": "not a file listing, actual architectural",
+      "start": 47.28,
+      "duration": 5.12
+    },
+    {
+      "text": "understanding. Then go deeper.",
+      "start": 49.84,
+      "duration": 2.719
+    },
+    {
+      "text": ">> [music]",
+      "start": 52.4,
+      "duration": 2.08
+    },
+    {
+      "text": ">> Ask about the main patterns, how the",
+      "start": 52.559,
+      "duration": 3.68
+    },
+    {
+      "text": "components connect, where the business",
+      "start": 54.48,
+      "duration": 3.919
+    },
+    {
+      "text": "logic lives, and when you need",
+      "start": 56.239,
+      "duration": 4.96
+    },
+    {
+      "text": "specifics, trace the execution flow.",
+      "start": 58.399,
+      "duration": 5.041
+    },
+    {
+      "text": "Say, trace the login process from front",
+      "start": 61.199,
+      "duration": 5.121
+    },
+    {
+      "text": "end to database. Claude follows the code",
+      "start": 63.44,
+      "duration": 5.52
+    },
+    {
+      "text": "path across files through middleware",
+      "start": 66.32,
+      "duration": 5.28
+    },
+    {
+      "text": "into the data layer and explains every",
+      "start": 68.96,
+      "duration": 4.8
+    },
+    {
+      "text": "step. What used to take weeks of",
+      "start": 71.6,
+      "duration": 4.08
+    },
+    {
+      "text": "onboarding now takes a single",
+      "start": 73.76,
+      "duration": 5.76
+    },
+    {
+      "text": "conversation. Workflow two, fixing bugs,",
+      "start": 75.68,
+      "duration": 7.2
+    },
+    {
+      "text": "share the error, get the fix. Paste your",
+      "start": 79.52,
+      "duration": 5.599
+    },
+    {
+      "text": "error message directly into Claude. The",
+      "start": 82.88,
+      "duration": 4.32
+    },
+    {
+      "text": "stack trace, the failing test output,",
+      "start": 85.119,
+      "duration": 4.32
+    },
+    {
+      "text": "whatever you've got. Claude reads the",
+      "start": 87.2,
+      "duration": 4.32
+    },
+    {
+      "text": "error, finds the source files,",
+      "start": 89.439,
+      "duration": 4.081
+    },
+    {
+      "text": "identifies the root cause, and suggest",
+      "start": 91.52,
+      "duration": 5.279
+    },
+    {
+      "text": "the fix. But here's the real power. Tell",
+      "start": 93.52,
+      "duration": 6.32
+    },
+    {
+      "text": "Claude to apply the fix and verify it.",
+      "start": 96.799,
+      "duration": 6.241
+    },
+    {
+      "text": "One prompt. Fix this and run the tests.",
+      "start": 99.84,
+      "duration": 5.44
+    },
+    {
+      "text": "It edits the code, runs your test suite,",
+      "start": 103.04,
+      "duration": 5.119
+    },
+    {
+      "text": "and confirms everything passes. Hours of",
+      "start": 105.28,
+      "duration": 4.479
+    },
+    {
+      "text": "debugging compressed into one",
+      "start": 108.159,
+      "duration": 4.161
+    },
+    {
+      "text": "conversation. Workflow three,",
+      "start": 109.759,
+      "duration": 5.04
+    },
+    {
+      "text": "refactoring and testing. Modernize code",
+      "start": 112.32,
+      "duration": 5.68
+    },
+    {
+      "text": "safely. Good. Tell Claude to find",
+      "start": 114.799,
+      "duration": 5.761
+    },
+    {
+      "text": "deprecated patterns in your codebase. It",
+      "start": 118.0,
+      "duration": 5.52
+    },
+    {
+      "text": "scans every file, flags outdated APIs,",
+      "start": 120.56,
+      "duration": 5.44
+    },
+    {
+      "text": "and suggests modern replacements. Then",
+      "start": 123.52,
+      "duration": 4.239
+    },
+    {
+      "text": "ask it to apply the changes",
+      "start": 126.0,
+      "duration": 4.8
+    },
+    {
+      "text": "incrementally with tests at each step.",
+      "start": 127.759,
+      "duration": 5.041
+    },
+    {
+      "text": "For testing, Clot reads your existing",
+      "start": 130.8,
+      "duration": 4.32
+    },
+    {
+      "text": "test files to learn the style, the",
+      "start": 132.8,
+      "duration": 4.48
+    },
+    {
+      "text": "frameworks you use, the assertion",
+      "start": 135.12,
+      "duration": 4.72
+    },
+    {
+      "text": "patterns. Then it generates new tests",
+      "start": 137.28,
+      "duration": 5.36
+    },
+    {
+      "text": "that match. Not generic boiler plate,",
+      "start": 139.84,
+      "duration": 5.039
+    },
+    {
+      "text": "but tests that look like your team wrote",
+      "start": 142.64,
+      "duration": 5.679
+    },
+    {
+      "text": "them. 14 tests pass. Zero regressions.",
+      "start": 144.879,
+      "duration": 8.08
+    },
+    {
+      "text": "Code modernized. Workflow 4. Plan mode.",
+      "start": 148.319,
+      "duration": 6.401
+    },
+    {
+      "text": "The safety net you didn't know you",
+      "start": 152.959,
+      "duration": 4.321
+    },
+    {
+      "text": "needed. Press shift plus tap twice to",
+      "start": 154.72,
+      "duration": 5.36
+    },
+    {
+      "text": "enter plan mode. Now cloud explores your",
+      "start": 157.28,
+      "duration": 5.44
+    },
+    {
+      "text": "codebase in readonly mode. It reads",
+      "start": 160.08,
+      "duration": 5.36
+    },
+    {
+      "text": "files, analyzes patterns, but touches",
+      "start": 162.72,
+      "duration": 5.68
+    },
+    {
+      "text": "nothing. The workflow is simple. Explore",
+      "start": 165.44,
+      "duration": 6.0
+    },
+    {
+      "text": "first. Build a plan. Then switch back to",
+      "start": 168.4,
+      "duration": 6.08
+    },
+    {
+      "text": "normal mode and implement.",
+      "start": 171.44,
+      "duration": 5.84
+    },
+    {
+      "text": "Press Ctrl + G to edit the plan in your",
+      "start": 174.48,
+      "duration": 5.52
+    },
+    {
+      "text": "text editor before Claude starts coding.",
+      "start": 177.28,
+      "duration": 4.56
+    },
+    {
+      "text": "Use this for multifile changes,",
+      "start": 180.0,
+      "duration": 4.319
+    },
+    {
+      "text": "unfamiliar code bases, or any refactor",
+      "start": 181.84,
+      "duration": 5.6
+    },
+    {
+      "text": "where getting the approach wrong costs.",
+      "start": 184.319,
+      "duration": 6.401
+    },
+    {
+      "text": "Workflow 5. Pull requests. One command",
+      "start": 187.44,
+      "duration": 4.799
+    },
+    {
+      "text": "done.",
+      "start": 190.72,
+      "duration": 4.48
+    },
+    {
+      "text": "Type / commit pushpr. Claude reviews",
+      "start": 192.239,
+      "duration": 5.28
+    },
+    {
+      "text": "your changes, writes the commit message,",
+      "start": 195.2,
+      "duration": 4.56
+    },
+    {
+      "text": "pushes to remote, and opens the PR with",
+      "start": 197.519,
+      "duration": 4.401
+    },
+    {
+      "text": "a proper description.",
+      "start": 199.76,
+      "duration": 5.28
+    },
+    {
+      "text": "30 seconds start to finish. Later,",
+      "start": 201.92,
+      "duration": 5.76
+    },
+    {
+      "text": "resume that exact conversation with from",
+      "start": 205.04,
+      "duration": 5.6
+    },
+    {
+      "text": "PR and the PR number. The full context",
+      "start": 207.68,
+      "duration": 5.919
+    },
+    {
+      "text": "is restored. Every file Claude read,",
+      "start": 210.64,
+      "duration": 6.0
+    },
+    {
+      "text": "every decision it made. Workflow six,",
+      "start": 213.599,
+      "duration": 5.041
+    },
+    {
+      "text": "sub agents. This is the hidden",
+      "start": 216.64,
+      "duration": 4.959
+    },
+    {
+      "text": "superpower. Here's the problem. Claude's",
+      "start": 218.64,
+      "duration": 5.44
+    },
+    {
+      "text": "context window fills up fast. Every file",
+      "start": 221.599,
+      "duration": 5.28
+    },
+    {
+      "text": "it reads, every command output, it all",
+      "start": 224.08,
+      "duration": 5.2
+    },
+    {
+      "text": "accumulates. Performance degrades as",
+      "start": 226.879,
+      "duration": 5.28
+    },
+    {
+      "text": "context grows. The solution delegate",
+      "start": 229.28,
+      "duration": 5.92
+    },
+    {
+      "text": "research to sub agents. Say use sub",
+      "start": 232.159,
+      "duration": 5.201
+    },
+    {
+      "text": "agents to investigate the authentication",
+      "start": 235.2,
+      "duration": 4.959
+    },
+    {
+      "text": "system. The sub agent explores in its",
+      "start": 237.36,
+      "duration": 5.2
+    },
+    {
+      "text": "own context window, reads dozens of",
+      "start": 240.159,
+      "duration": 5.201
+    },
+    {
+      "text": "files, and returns a clean summary. Your",
+      "start": 242.56,
+      "duration": 5.759
+    },
+    {
+      "text": "main conversation stays lean. Take it",
+      "start": 245.36,
+      "duration": 4.64
+    },
+    {
+      "text": "further with the writer reviewer",
+      "start": 248.319,
+      "duration": 4.0
+    },
+    {
+      "text": "pattern. One session implements the",
+      "start": 250.0,
+      "duration": 5.519
+    },
+    {
+      "text": "feature. A second session reviews it",
+      "start": 252.319,
+      "duration": 5.92
+    },
+    {
+      "text": "with fresh context. Two perspectives,",
+      "start": 255.519,
+      "duration": 5.761
+    },
+    {
+      "text": "better code. Workflow 7, pipes and",
+      "start": 258.239,
+      "duration": 6.001
+    },
+    {
+      "text": "automation. Claude as a Unix tool. No",
+      "start": 261.28,
+      "duration": 5.919
+    },
+    {
+      "text": "pipe data in, get results out. Cat your",
+      "start": 264.24,
+      "duration": 5.92
+    },
+    {
+      "text": "build errors into claude. Ask for a fix.",
+      "start": 267.199,
+      "duration": 7.121
+    },
+    {
+      "text": "Pipe the output to a file. One line. No",
+      "start": 270.16,
+      "duration": 6.56
+    },
+    {
+      "text": "interactive session needed. Use this in",
+      "start": 274.32,
+      "duration": 4.96
+    },
+    {
+      "text": "CI. Add Claude as a code reviewer in",
+      "start": 276.72,
+      "duration": 5.44
+    },
+    {
+      "text": "your build pipeline. Structured output",
+      "start": 279.28,
+      "duration": 5.919
+    },
+    {
+      "text": "with output format JSON for parsing or",
+      "start": 282.16,
+      "duration": 6.4
+    },
+    {
+      "text": "go bigger. Loop Claw across 2,000 files",
+      "start": 285.199,
+      "duration": 5.921
+    },
+    {
+      "text": "for a migration. Fan out. Run in",
+      "start": 288.56,
+      "duration": 4.8
+    },
+    {
+      "text": "parallel. Restrict tools with allowed",
+      "start": 291.12,
+      "duration": 5.76
+    },
+    {
+      "text": "tools. Workflow 8. Session mastery.",
+      "start": 293.36,
+      "duration": 5.92
+    },
+    {
+      "text": "Never lose context again. Three",
+      "start": 296.88,
+      "duration": 5.36
+    },
+    {
+      "text": "commands. Continue resumes your latest",
+      "start": 299.28,
+      "duration": 4.639
+    },
+    {
+      "text": "conversation.",
+      "start": 302.24,
+      "duration": 3.92
+    },
+    {
+      "text": "Resume lets you pick from any previous",
+      "start": 303.919,
+      "duration": 4.801
+    },
+    {
+      "text": "session. Slash rename gives sessions",
+      "start": 306.16,
+      "duration": 5.12
+    },
+    {
+      "text": "names you can find later. And here's the",
+      "start": 308.72,
+      "duration": 5.44
+    },
+    {
+      "text": "single most important habit. Slash clear",
+      "start": 311.28,
+      "duration": 5.52
+    },
+    {
+      "text": "between unrelated tasks. Long sessions",
+      "start": 314.16,
+      "duration": 4.96
+    },
+    {
+      "text": "with irrelevant context degrade Claude's",
+      "start": 316.8,
+      "duration": 4.56
+    },
+    {
+      "text": "performance. A fresh start with a better",
+      "start": 319.12,
+      "duration": 4.4
+    },
+    {
+      "text": "prompt always outperforms a cluttered",
+      "start": 321.36,
+      "duration": 5.52
+    },
+    {
+      "text": "session. Eight workflows, one tool.",
+      "start": 323.52,
+      "duration": 5.28
+    },
+    {
+      "text": "Start with the one that saves you the",
+      "start": 326.88,
+      "duration": 4.4
+    },
+    {
+      "text": "most time. Full documentation is linked",
+      "start": 328.8,
+      "duration": 4.8
+    },
+    {
+      "text": "below. If you watched our first video on",
+      "start": 331.28,
+      "duration": 4.72
+    },
+    {
+      "text": "how claude code works, this is your next",
+      "start": 333.6,
+      "duration": 5.439
+    },
+    {
+      "text": "step. Subscribe for more. See you in the",
+      "start": 336.0,
+      "duration": 6.199
+    },
+    {
+      "text": "next one.",
+      "start": 339.039,
+      "duration": 3.16
+    }
+  ],
+  "text": "Eight workflows. Explore code bases. Squash [music] bugs. Chip PRs in seconds. Automate with pipes. Manage context like [music] a pro. This is how power users actually work with clawed code. You just joined a new team. 50,000 lines of code. You don't know where anything is. [music] The architecture dogs are 6 months still. Your onboarding buddy is on vacation. [music] But what if you could understand any code base in 5 minutes? Not by reading docs. Not by asking teammates, by having a conversation. [music] Here are eight workflows that change everything. Workflow one, exploring [music] code bases. Start broad, then go deep. Ask Claude for an overview. It reads your files, maps [music] the structure, and gives you the big picture in seconds, not a file listing, actual architectural understanding. Then go deeper. >> [music] >> Ask about the main patterns, how the components connect, where the business logic lives, and when you need specifics, trace the execution flow. Say, trace the login process from front end to database. Claude follows the code path across files through middleware into the data layer and explains every step. What used to take weeks of onboarding now takes a single conversation. Workflow two, fixing bugs, share the error, get the fix. Paste your error message directly into Claude. The stack trace, the failing test output, whatever you've got. Claude reads the error, finds the source files, identifies the root cause, and suggest the fix. But here's the real power. Tell Claude to apply the fix and verify it. One prompt. Fix this and run the tests. It edits the code, runs your test suite, and confirms everything passes. Hours of debugging compressed into one conversation. Workflow three, refactoring and testing. Modernize code safely. Good. Tell Claude to find deprecated patterns in your codebase. It scans every file, flags outdated APIs, and suggests modern replacements. Then ask it to apply the changes incrementally with tests at each step. For testing, Clot reads your existing test files to learn the style, the frameworks you use, the assertion patterns. Then it generates new tests that match. Not generic boiler plate, but tests that look like your team wrote them. 14 tests pass. Zero regressions. Code modernized. Workflow 4. Plan mode. The safety net you didn't know you needed. Press shift plus tap twice to enter plan mode. Now cloud explores your codebase in readonly mode. It reads files, analyzes patterns, but touches nothing. The workflow is simple. Explore first. Build a plan. Then switch back to normal mode and implement. Press Ctrl + G to edit the plan in your text editor before Claude starts coding. Use this for multifile changes, unfamiliar code bases, or any refactor where getting the approach wrong costs. Workflow 5. Pull requests. One command done. Type / commit pushpr. Claude reviews your changes, writes the commit message, pushes to remote, and opens the PR with a proper description. 30 seconds start to finish. Later, resume that exact conversation with from PR and the PR number. The full context is restored. Every file Claude read, every decision it made. Workflow six, sub agents. This is the hidden superpower. Here's the problem. Claude's context window fills up fast. Every file it reads, every command output, it all accumulates. Performance degrades as context grows. The solution delegate research to sub agents. Say use sub agents to investigate the authentication system. The sub agent explores in its own context window, reads dozens of files, and returns a clean summary. Your main conversation stays lean. Take it further with the writer reviewer pattern. One session implements the feature. A second session reviews it with fresh context. Two perspectives, better code. Workflow 7, pipes and automation. Claude as a Unix tool. No pipe data in, get results out. Cat your build errors into claude. Ask for a fix. Pipe the output to a file. One line. No interactive session needed. Use this in CI. Add Claude as a code reviewer in your build pipeline. Structured output with output format JSON for parsing or go bigger. Loop Claw across 2,000 files for a migration. Fan out. Run in parallel. Restrict tools with allowed tools. Workflow 8. Session mastery. Never lose context again. Three commands. Continue resumes your latest conversation. Resume lets you pick from any previous session. Slash rename gives sessions names you can find later. And here's the single most important habit. Slash clear between unrelated tasks. Long sessions with irrelevant context degrade Claude's performance. A fresh start with a better prompt always outperforms a cluttered session. Eight workflows, one tool. Start with the one that saves you the most time. Full documentation is linked below. If you watched our first video on how claude code works, this is your next step. Subscribe for more. See you in the next one.",
+  "word_count": 807,
+  "entry_count": 133,
+  "time_taken": 3.409
+}

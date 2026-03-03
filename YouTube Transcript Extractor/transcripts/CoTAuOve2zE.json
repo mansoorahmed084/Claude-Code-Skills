@@ -1,0 +1,846 @@
+{
+  "success": true,
+  "video_id": "CoTAuOve2zE",
+  "url": "https://www.youtube.com/watch?v=CoTAuOve2zE",
+  "transcript": [
+    {
+      "text": "Seven features that transform cloud code",
+      "start": 0.48,
+      "duration": 4.0
+    },
+    {
+      "text": "from a smart assistant into a fully",
+      "start": 2.56,
+      "duration": 5.44
+    },
+    {
+      "text": "customized AI teammate. Clot.md skills",
+      "start": 4.48,
+      "duration": 6.56
+    },
+    {
+      "text": "sub aents agent teams MCP hooks and",
+      "start": 8.0,
+      "duration": 6.08
+    },
+    {
+      "text": "plugins. This is the extension layer. In",
+      "start": 11.04,
+      "duration": 5.36
+    },
+    {
+      "text": "video one, you learned how claude code",
+      "start": 14.08,
+      "duration": 5.76
+    },
+    {
+      "text": "thinks. The agentic loop, the tools, the",
+      "start": 16.4,
+      "duration": 6.0
+    },
+    {
+      "text": "safety model. But thinking is only half",
+      "start": 19.84,
+      "duration": 5.199
+    },
+    {
+      "text": "the equation. Claude's built-in tools",
+      "start": 22.4,
+      "duration": 4.959
+    },
+    {
+      "text": "handle file operations, search, and",
+      "start": 25.039,
+      "duration": 3.841
+    },
+    {
+      "text": "execution.",
+      "start": 27.359,
+      "duration": 3.92
+    },
+    {
+      "text": "But what they can't do, remember your",
+      "start": 28.88,
+      "duration": 4.56
+    },
+    {
+      "text": "project conventions across sessions,",
+      "start": 31.279,
+      "duration": 4.321
+    },
+    {
+      "text": "connect to your database, run your",
+      "start": 33.44,
+      "duration": 4.4
+    },
+    {
+      "text": "deploy workflow on command, or",
+      "start": 35.6,
+      "duration": 4.479
+    },
+    {
+      "text": "coordinate multiple agents on a single",
+      "start": 37.84,
+      "duration": 5.36
+    },
+    {
+      "text": "task. That's the extension layer. The",
+      "start": 40.079,
+      "duration": 5.121
+    },
+    {
+      "text": "extension layer has seven features, each",
+      "start": 43.2,
+      "duration": 3.839
+    },
+    {
+      "text": "pluging into a different part of the",
+      "start": 45.2,
+      "duration": 5.199
+    },
+    {
+      "text": "agentic loop. Claude DD adds persistent",
+      "start": 47.039,
+      "duration": 6.241
+    },
+    {
+      "text": "context. Claude sees every session.",
+      "start": 50.399,
+      "duration": 5.441
+    },
+    {
+      "text": "Skills add reusable workflows you invoke",
+      "start": 53.28,
+      "duration": 5.2
+    },
+    {
+      "text": "on command. Subagens run isolated",
+      "start": 55.84,
+      "duration": 5.12
+    },
+    {
+      "text": "workers with their own context. Agent",
+      "start": 58.48,
+      "duration": 4.32
+    },
+    {
+      "text": "teams coordinate multiple sessions in",
+      "start": 60.96,
+      "duration": 4.72
+    },
+    {
+      "text": "parallel. MCP connects cla to external",
+      "start": 62.8,
+      "duration": 5.44
+    },
+    {
+      "text": "services. Hooks fire automation scripts",
+      "start": 65.68,
+      "duration": 5.119
+    },
+    {
+      "text": "on events and plugins package everything",
+      "start": 68.24,
+      "duration": 5.199
+    },
+    {
+      "text": "for sharing across repos and teams.",
+      "start": 70.799,
+      "duration": 5.921
+    },
+    {
+      "text": "Claude MD is your project's memory.",
+      "start": 73.439,
+      "duration": 5.921
+    },
+    {
+      "text": "Write your conventions once. Use PNPM",
+      "start": 76.72,
+      "duration": 5.84
+    },
+    {
+      "text": "not mpm. Run tests before committing.",
+      "start": 79.36,
+      "duration": 6.96
+    },
+    {
+      "text": "API keys invol and claude remembers them",
+      "start": 82.56,
+      "duration": 6.64
+    },
+    {
+      "text": "every session. It loads at startup and",
+      "start": 86.32,
+      "duration": 5.2
+    },
+    {
+      "text": "stays in every request. Files are",
+      "start": 89.2,
+      "duration": 4.72
+    },
+    {
+      "text": "additive across levels, manage policies",
+      "start": 91.52,
+      "duration": 5.279
+    },
+    {
+      "text": "from your organization, user settings,",
+      "start": 93.92,
+      "duration": 4.64
+    },
+    {
+      "text": "project root instructions, even",
+      "start": 96.799,
+      "duration": 4.481
+    },
+    {
+      "text": "subdirectory specific rules. As you work",
+      "start": 98.56,
+      "duration": 4.559
+    },
+    {
+      "text": "in different folders, Claude picks up",
+      "start": 101.28,
+      "duration": 4.479
+    },
+    {
+      "text": "the local context automatically. The key",
+      "start": 103.119,
+      "duration": 5.441
+    },
+    {
+      "text": "constraint, keep it under 500 lines. Too",
+      "start": 105.759,
+      "duration": 4.72
+    },
+    {
+      "text": "much context becomes noise that makes",
+      "start": 108.56,
+      "duration": 4.48
+    },
+    {
+      "text": "Claude less effective.",
+      "start": 110.479,
+      "duration": 4.32
+    },
+    {
+      "text": "When it grows beyond that, move",
+      "start": 113.04,
+      "duration": 4.399
+    },
+    {
+      "text": "reference material to skills which load",
+      "start": 114.799,
+      "duration": 5.441
+    },
+    {
+      "text": "on demand. Skills are the most flexible",
+      "start": 117.439,
+      "duration": 5.601
+    },
+    {
+      "text": "extension. A skill is a markdown file",
+      "start": 120.24,
+      "duration": 4.8
+    },
+    {
+      "text": "containing knowledge workflows or",
+      "start": 123.04,
+      "duration": 4.88
+    },
+    {
+      "text": "instructions. There are two types.",
+      "start": 125.04,
+      "duration": 5.199
+    },
+    {
+      "text": "Reference skills like your API style",
+      "start": 127.92,
+      "duration": 5.12
+    },
+    {
+      "text": "guide Claude loads automatically when",
+      "start": 130.239,
+      "duration": 6.0
+    },
+    {
+      "text": "relevant. Action skills you invoke with",
+      "start": 133.04,
+      "duration": 7.04
+    },
+    {
+      "text": "a slash command. Type deploy and cloud",
+      "start": 136.239,
+      "duration": 5.921
+    },
+    {
+      "text": "follows your deployment checklist step",
+      "start": 140.08,
+      "duration": 5.12
+    },
+    {
+      "text": "by step. Here's what makes skills smart.",
+      "start": 142.16,
+      "duration": 5.84
+    },
+    {
+      "text": "Only descriptions load at startup. The",
+      "start": 145.2,
+      "duration": 5.44
+    },
+    {
+      "text": "full content loads on demand when used.",
+      "start": 148.0,
+      "duration": 4.56
+    },
+    {
+      "text": "That means dozens of skills with near",
+      "start": 150.64,
+      "duration": 4.08
+    },
+    {
+      "text": "zero context cost until you actually",
+      "start": 152.56,
+      "duration": 4.24
+    },
+    {
+      "text": "need them. And for skills with side",
+      "start": 154.72,
+      "duration": 5.2
+    },
+    {
+      "text": "effects, set disable model invocation to",
+      "start": 156.8,
+      "duration": 5.439
+    },
+    {
+      "text": "true. Claude won't even see them until",
+      "start": 159.92,
+      "duration": 5.12
+    },
+    {
+      "text": "you trigger manually. Zero cost, full",
+      "start": 162.239,
+      "duration": 4.481
+    },
+    {
+      "text": "control. You decide when the skill",
+      "start": 165.04,
+      "duration": 4.559
+    },
+    {
+      "text": "activates. Not the model. Sub agents are",
+      "start": 166.72,
+      "duration": 4.64
+    },
+    {
+      "text": "specialized workers with their own",
+      "start": 169.599,
+      "duration": 4.881
+    },
+    {
+      "text": "context window. Need to research a code",
+      "start": 171.36,
+      "duration": 6.08
+    },
+    {
+      "text": "base. Spawn a sub agent. It reads dozens",
+      "start": 174.48,
+      "duration": 4.96
+    },
+    {
+      "text": "of files, traces execution paths,",
+      "start": 177.44,
+      "duration": 5.28
+    },
+    {
+      "text": "analyzes patterns, and returns only a",
+      "start": 179.44,
+      "duration": 5.68
+    },
+    {
+      "text": "summary. Your main conversation stays",
+      "start": 182.72,
+      "duration": 6.32
+    },
+    {
+      "text": "clean. Sub agents get fresh context. The",
+      "start": 185.12,
+      "duration": 6.32
+    },
+    {
+      "text": "system prompt any skills you specify,",
+      "start": 189.04,
+      "duration": 5.52
+    },
+    {
+      "text": "claude, autom, and get status. They",
+      "start": 191.44,
+      "duration": 4.96
+    },
+    {
+      "text": "don't inherit your conversation history",
+      "start": 194.56,
+      "duration": 4.8
+    },
+    {
+      "text": "or invoked skills. That isolation is the",
+      "start": 196.4,
+      "duration": 4.559
+    },
+    {
+      "text": "feature.",
+      "start": 199.36,
+      "duration": 3.599
+    },
+    {
+      "text": "The sub agent does heavy lifting in its",
+      "start": 200.959,
+      "duration": 4.161
+    },
+    {
+      "text": "own space and only the results come",
+      "start": 202.959,
+      "duration": 4.481
+    },
+    {
+      "text": "back. Perfect for tasks that would",
+      "start": 205.12,
+      "duration": 4.479
+    },
+    {
+      "text": "otherwise bloat your main context",
+      "start": 207.44,
+      "duration": 5.28
+    },
+    {
+      "text": "window. Agent teams take this further.",
+      "start": 209.599,
+      "duration": 5.36
+    },
+    {
+      "text": "Instead of workers reporting back to a",
+      "start": 212.72,
+      "duration": 4.799
+    },
+    {
+      "text": "single boss, agent teams are independent",
+      "start": 214.959,
+      "duration": 4.721
+    },
+    {
+      "text": "clot code sessions that communicate with",
+      "start": 217.519,
+      "duration": 4.64
+    },
+    {
+      "text": "each other. Each teammate has its own",
+      "start": 219.68,
+      "duration": 5.04
+    },
+    {
+      "text": "context window. They share a task list",
+      "start": 222.159,
+      "duration": 5.201
+    },
+    {
+      "text": "and coordinate autonomously. They can",
+      "start": 224.72,
+      "duration": 4.72
+    },
+    {
+      "text": "message each other directly, sharing",
+      "start": 227.36,
+      "duration": 4.239
+    },
+    {
+      "text": "findings, challenging hypotheses,",
+      "start": 229.44,
+      "duration": 4.4
+    },
+    {
+      "text": "building on each other's work. Think of",
+      "start": 231.599,
+      "duration": 4.64
+    },
+    {
+      "text": "it, spawn three reviewers to check",
+      "start": 233.84,
+      "duration": 4.64
+    },
+    {
+      "text": "security, performance, and tests",
+      "start": 236.239,
+      "duration": 4.401
+    },
+    {
+      "text": "simultaneously. Each one works",
+      "start": 238.48,
+      "duration": 4.319
+    },
+    {
+      "text": "independently, discusses findings with",
+      "start": 240.64,
+      "duration": 4.56
+    },
+    {
+      "text": "the others, and converges on a result.",
+      "start": 242.799,
+      "duration": 4.401
+    },
+    {
+      "text": "This is experimental, disabled by",
+      "start": 245.2,
+      "duration": 4.56
+    },
+    {
+      "text": "default, but it's the future of agentic",
+      "start": 247.2,
+      "duration": 5.679
+    },
+    {
+      "text": "collaboration. MCP model context",
+      "start": 249.76,
+      "duration": 5.92
+    },
+    {
+      "text": "protocol connected connects cla to",
+      "start": 252.879,
+      "duration": 6.001
+    },
+    {
+      "text": "external services. Query your database.",
+      "start": 255.68,
+      "duration": 6.16
+    },
+    {
+      "text": "Post to Slack. Control a browser. Tool",
+      "start": 258.88,
+      "duration": 5.28
+    },
+    {
+      "text": "definitions load at startup and Claude",
+      "start": 261.84,
+      "duration": 4.639
+    },
+    {
+      "text": "uses them throughout your session. Tool",
+      "start": 264.16,
+      "duration": 5.2
+    },
+    {
+      "text": "search enabled by default. The one loads",
+      "start": 266.479,
+      "duration": 5.361
+    },
+    {
+      "text": "tools up to 10% of context and defers",
+      "start": 269.36,
+      "duration": 5.2
+    },
+    {
+      "text": "the rest until needed. Smart resource",
+      "start": 271.84,
+      "duration": 5.919
+    },
+    {
+      "text": "management. One important detail. MCP",
+      "start": 274.56,
+      "duration": 4.56
+    },
+    {
+      "text": "connections can fail silently",
+      "start": 277.759,
+      "duration": 4.0
+    },
+    {
+      "text": "midsession. If a server disconnects, its",
+      "start": 279.12,
+      "duration": 5.76
+    },
+    {
+      "text": "tools vanish without warning. Run or MCP",
+      "start": 281.759,
+      "duration": 5.44
+    },
+    {
+      "text": "to check connection status anytime.",
+      "start": 284.88,
+      "duration": 4.24
+    },
+    {
+      "text": "Hooks are deterministic scripts that",
+      "start": 287.199,
+      "duration": 5.28
+    },
+    {
+      "text": "fire on life cycle events. Edit a file.",
+      "start": 289.12,
+      "duration": 6.799
+    },
+    {
+      "text": "ESLint runs automatically. Commit code",
+      "start": 292.479,
+      "duration": 6.081
+    },
+    {
+      "text": "formatter triggers. Submit a prompt.",
+      "start": 295.919,
+      "duration": 5.521
+    },
+    {
+      "text": "Activity gets locked. The magic zero",
+      "start": 298.56,
+      "duration": 5.28
+    },
+    {
+      "text": "context cost. Hooks run completely",
+      "start": 301.44,
+      "duration": 4.96
+    },
+    {
+      "text": "outside the agentic loop. They don't",
+      "start": 303.84,
+      "duration": 5.04
+    },
+    {
+      "text": "affect what Claude sees or knows. Pure",
+      "start": 306.4,
+      "duration": 5.28
+    },
+    {
+      "text": "automation, no overhead, and hooks from",
+      "start": 308.88,
+      "duration": 5.599
+    },
+    {
+      "text": "all sources merge. Every registered hook",
+      "start": 311.68,
+      "duration": 5.44
+    },
+    {
+      "text": "fires for its matching event. Plugins",
+      "start": 314.479,
+      "duration": 4.72
+    },
+    {
+      "text": "are the packaging layer. A plug-in",
+      "start": 317.12,
+      "duration": 5.12
+    },
+    {
+      "text": "bundle skills, hooks, sub aents, and MCP",
+      "start": 319.199,
+      "duration": 5.921
+    },
+    {
+      "text": "servers into one installable unit.",
+      "start": 322.24,
+      "duration": 5.36
+    },
+    {
+      "text": "Plug-in skills are namespaced, taught my",
+      "start": 325.12,
+      "duration": 4.0
+    },
+    {
+      "text": "plug-in.",
+      "start": 327.6,
+      "duration": 3.76
+    },
+    {
+      "text": "So multiple plugins coexist without",
+      "start": 329.12,
+      "duration": 4.24
+    },
+    {
+      "text": "conflicts. Share setups across",
+      "start": 331.36,
+      "duration": 3.839
+    },
+    {
+      "text": "repositories, distribute through",
+      "start": 333.36,
+      "duration": 4.399
+    },
+    {
+      "text": "marketplaces. It's the ecosystem layer",
+      "start": 335.199,
+      "duration": 5.121
+    },
+    {
+      "text": "that makes everything portable. These",
+      "start": 337.759,
+      "duration": 5.041
+    },
+    {
+      "text": "features combine powerfully. MCP",
+      "start": 340.32,
+      "duration": 4.96
+    },
+    {
+      "text": "provides the database connection. A",
+      "start": 342.8,
+      "duration": 4.72
+    },
+    {
+      "text": "skill teaches claude your schema and",
+      "start": 345.28,
+      "duration": 4.16
+    },
+    {
+      "text": "query patterns.",
+      "start": 347.52,
+      "duration": 4.08
+    },
+    {
+      "text": "A skill spawns sub agents for parallel",
+      "start": 349.44,
+      "duration": 5.039
+    },
+    {
+      "text": "code reviews, security, performance, and",
+      "start": 351.6,
+      "duration": 6.0
+    },
+    {
+      "text": "style running simultaneously.",
+      "start": 354.479,
+      "duration": 4.961
+    },
+    {
+      "text": "claude.md",
+      "start": 357.6,
+      "duration": 4.96
+    },
+    {
+      "text": "holds your always on rules skills hold",
+      "start": 359.44,
+      "duration": 4.96
+    },
+    {
+      "text": "the reference material you load on",
+      "start": 362.56,
+      "duration": 3.68
+    },
+    {
+      "text": "demand",
+      "start": 364.4,
+      "duration": 5.2
+    },
+    {
+      "text": "hook plus MCP a postedit hook sends a",
+      "start": 366.24,
+      "duration": 5.76
+    },
+    {
+      "text": "Slack notification when Claude modifies",
+      "start": 369.6,
+      "duration": 4.96
+    },
+    {
+      "text": "critical files each feature solves one",
+      "start": 372.0,
+      "duration": 5.36
+    },
+    {
+      "text": "problem together they solve your entire",
+      "start": 374.56,
+      "duration": 5.28
+    },
+    {
+      "text": "workflow every extension consumes",
+      "start": 377.36,
+      "duration": 4.48
+    },
+    {
+      "text": "context here's your optimization",
+      "start": 379.84,
+      "duration": 4.56
+    },
+    {
+      "text": "playbook hooks cost nothing use them",
+      "start": 381.84,
+      "duration": 5.359
+    },
+    {
+      "text": "freely sub aents are isolated ated no",
+      "start": 384.4,
+      "duration": 4.88
+    },
+    {
+      "text": "main context impact skills load",
+      "start": 387.199,
+      "duration": 4.881
+    },
+    {
+      "text": "descriptions only full content on demand",
+      "start": 389.28,
+      "duration": 5.28
+    },
+    {
+      "text": "MCP use tool search to defer less used",
+      "start": 392.08,
+      "duration": 6.16
+    },
+    {
+      "text": "tools cla MD cost every request keep it",
+      "start": 394.56,
+      "duration": 7.28
+    },
+    {
+      "text": "lean the rule always on for rules on",
+      "start": 398.24,
+      "duration": 6.079
+    },
+    {
+      "text": "demand for knowledge isolated for heavy",
+      "start": 401.84,
+      "duration": 5.44
+    },
+    {
+      "text": "work external for automation ready to",
+      "start": 404.319,
+      "duration": 6.16
+    },
+    {
+      "text": "customize clot code start simple add",
+      "start": 407.28,
+      "duration": 5.759
+    },
+    {
+      "text": "clot MD for your project conventions",
+      "start": 410.479,
+      "duration": 4.481
+    },
+    {
+      "text": "create a skill for your first reusable",
+      "start": 413.039,
+      "duration": 4.401
+    },
+    {
+      "text": "workflow connect a service with MCP when",
+      "start": 414.96,
+      "duration": 4.799
+    },
+    {
+      "text": "you need external data. The extension",
+      "start": 417.44,
+      "duration": 4.56
+    },
+    {
+      "text": "system grows with you. Full docs are",
+      "start": 419.759,
+      "duration": 7.081
+    },
+    {
+      "text": "linked below. See you in the next one.",
+      "start": 422.0,
+      "duration": 4.84
+    }
+  ],
+  "text": "Seven features that transform cloud code from a smart assistant into a fully customized AI teammate. Clot.md skills sub aents agent teams MCP hooks and plugins. This is the extension layer. In video one, you learned how claude code thinks. The agentic loop, the tools, the safety model. But thinking is only half the equation. Claude's built-in tools handle file operations, search, and execution. But what they can't do, remember your project conventions across sessions, connect to your database, run your deploy workflow on command, or coordinate multiple agents on a single task. That's the extension layer. The extension layer has seven features, each pluging into a different part of the agentic loop. Claude DD adds persistent context. Claude sees every session. Skills add reusable workflows you invoke on command. Subagens run isolated workers with their own context. Agent teams coordinate multiple sessions in parallel. MCP connects cla to external services. Hooks fire automation scripts on events and plugins package everything for sharing across repos and teams. Claude MD is your project's memory. Write your conventions once. Use PNPM not mpm. Run tests before committing. API keys invol and claude remembers them every session. It loads at startup and stays in every request. Files are additive across levels, manage policies from your organization, user settings, project root instructions, even subdirectory specific rules. As you work in different folders, Claude picks up the local context automatically. The key constraint, keep it under 500 lines. Too much context becomes noise that makes Claude less effective. When it grows beyond that, move reference material to skills which load on demand. Skills are the most flexible extension. A skill is a markdown file containing knowledge workflows or instructions. There are two types. Reference skills like your API style guide Claude loads automatically when relevant. Action skills you invoke with a slash command. Type deploy and cloud follows your deployment checklist step by step. Here's what makes skills smart. Only descriptions load at startup. The full content loads on demand when used. That means dozens of skills with near zero context cost until you actually need them. And for skills with side effects, set disable model invocation to true. Claude won't even see them until you trigger manually. Zero cost, full control. You decide when the skill activates. Not the model. Sub agents are specialized workers with their own context window. Need to research a code base. Spawn a sub agent. It reads dozens of files, traces execution paths, analyzes patterns, and returns only a summary. Your main conversation stays clean. Sub agents get fresh context. The system prompt any skills you specify, claude, autom, and get status. They don't inherit your conversation history or invoked skills. That isolation is the feature. The sub agent does heavy lifting in its own space and only the results come back. Perfect for tasks that would otherwise bloat your main context window. Agent teams take this further. Instead of workers reporting back to a single boss, agent teams are independent clot code sessions that communicate with each other. Each teammate has its own context window. They share a task list and coordinate autonomously. They can message each other directly, sharing findings, challenging hypotheses, building on each other's work. Think of it, spawn three reviewers to check security, performance, and tests simultaneously. Each one works independently, discusses findings with the others, and converges on a result. This is experimental, disabled by default, but it's the future of agentic collaboration. MCP model context protocol connected connects cla to external services. Query your database. Post to Slack. Control a browser. Tool definitions load at startup and Claude uses them throughout your session. Tool search enabled by default. The one loads tools up to 10% of context and defers the rest until needed. Smart resource management. One important detail. MCP connections can fail silently midsession. If a server disconnects, its tools vanish without warning. Run or MCP to check connection status anytime. Hooks are deterministic scripts that fire on life cycle events. Edit a file. ESLint runs automatically. Commit code formatter triggers. Submit a prompt. Activity gets locked. The magic zero context cost. Hooks run completely outside the agentic loop. They don't affect what Claude sees or knows. Pure automation, no overhead, and hooks from all sources merge. Every registered hook fires for its matching event. Plugins are the packaging layer. A plug-in bundle skills, hooks, sub aents, and MCP servers into one installable unit. Plug-in skills are namespaced, taught my plug-in. So multiple plugins coexist without conflicts. Share setups across repositories, distribute through marketplaces. It's the ecosystem layer that makes everything portable. These features combine powerfully. MCP provides the database connection. A skill teaches claude your schema and query patterns. A skill spawns sub agents for parallel code reviews, security, performance, and style running simultaneously. claude.md holds your always on rules skills hold the reference material you load on demand hook plus MCP a postedit hook sends a Slack notification when Claude modifies critical files each feature solves one problem together they solve your entire workflow every extension consumes context here's your optimization playbook hooks cost nothing use them freely sub aents are isolated ated no main context impact skills load descriptions only full content on demand MCP use tool search to defer less used tools cla MD cost every request keep it lean the rule always on for rules on demand for knowledge isolated for heavy work external for automation ready to customize clot code start simple add clot MD for your project conventions create a skill for your first reusable workflow connect a service with MCP when you need external data. The extension system grows with you. Full docs are linked below. See you in the next one.",
+  "word_count": 959,
+  "entry_count": 167,
+  "time_taken": 4.146
+}

@@ -67,6 +67,36 @@ Search YouTube directly from Claude Code with structured results including title
 
 ---
 
+### 📝 YouTube Transcript Extractor (`/yt-transcript`)
+
+Extract transcripts from YouTube videos or playlists directly from Claude Code. Fast, scalable, and safe - uses YouTube's existing transcripts (no audio download required).
+
+**Features:**
+- Extract transcripts from single videos, multiple videos, or entire playlists
+- Fast extraction using YouTube's existing transcripts (typically < 1 second per video)
+- Built-in rate limiting to avoid getting blocked
+- Batch processing with concurrent requests
+- Multi-language support
+- JSON export with timing information
+
+**Quick Start:**
+```bash
+/yt-transcript https://www.youtube.com/watch?v=dQw4w9WgXcQ
+/yt-transcript VSFuqMh4hus --output transcript.json
+/yt-transcript https://www.youtube.com/playlist?list=PLxxx --output transcripts/
+/yt-transcript url1 url2 url3 --output transcripts/ --languages en es
+```
+
+**Options:**
+- `--output PATH`: Save transcript to file or directory
+- `--languages LANG`: Preferred language codes
+- `--rate-limit SEC`: Delay between requests (default: 0.5s)
+- `--workers N`: Concurrent requests (default: 5)
+
+📖 [Full Documentation →](YouTube%20Transcript%20Extractor/yt-transcript-skill-setup.md)
+
+---
+
 ## 📦 Installation
 
 ### Prerequisites
@@ -103,6 +133,7 @@ Once installed, simply use the slash command in Claude Code:
 ```
 /yt-search your search query here
 /yt-to-notebooklm your query --generate infographic
+/yt-transcript video_url --output transcript.json
 ```
 
 Each skill supports various options and flags. Check the individual skill documentation for details.
@@ -228,6 +259,12 @@ Claude Code Skills/
 ├── YouTube to NotebookLM/                 # YouTube + NotebookLM integration
 │   ├── yt_to_notebooklm.py               # Implementation script
 │   └── yt-to-notebooklm-setup.md         # Setup documentation
+├── YouTube Transcript Extractor/          # YouTube Transcript Extractor skill
+│   ├── youtube_transcript_extractor.py   # Implementation script
+│   ├── yt-transcript.md                  # Skill file (copy to .claude/commands/)
+│   ├── yt-transcript-skill-setup.md      # Setup documentation
+│   ├── README.md                         # Project documentation
+│   └── requirements.txt                  # Dependencies
 └── [Future Skills]/                       # Additional skills will be added here
 ```
 

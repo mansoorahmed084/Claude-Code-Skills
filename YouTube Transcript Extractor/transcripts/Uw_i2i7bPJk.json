@@ -1,0 +1,621 @@
+{
+  "success": true,
+  "video_id": "Uw_i2i7bPJk",
+  "url": "https://www.youtube.com/watch?v=Uw_i2i7bPJk",
+  "transcript": [
+    {
+      "text": "In this video, verification loops that",
+      "start": 0.4,
+      "duration": 3.68
+    },
+    {
+      "text": "transform Claude's output. The",
+      "start": 2.399,
+      "duration": 3.92
+    },
+    {
+      "text": "four-phase workflow, context management",
+      "start": 4.08,
+      "duration": 4.24
+    },
+    {
+      "text": "secrets and the antipatterns killing",
+      "start": 6.319,
+      "duration": 4.32
+    },
+    {
+      "text": "your productivity. You've been using",
+      "start": 8.32,
+      "duration": 5.04
+    },
+    {
+      "text": "Claude code at maybe 20% of what it can",
+      "start": 10.639,
+      "duration": 5.521
+    },
+    {
+      "text": "actually do. The official docs have a",
+      "start": 13.36,
+      "duration": 5.04
+    },
+    {
+      "text": "line that stopped me cold. They call",
+      "start": 16.16,
+      "duration": 4.8
+    },
+    {
+      "text": "verification the single highest leverage",
+      "start": 18.4,
+      "duration": 5.76
+    },
+    {
+      "text": "practice for better results. Not better",
+      "start": 20.96,
+      "duration": 5.84
+    },
+    {
+      "text": "prompts, not bigger context windows.",
+      "start": 24.16,
+      "duration": 4.959
+    },
+    {
+      "text": "Verification. Here are eight practices",
+      "start": 26.8,
+      "duration": 4.719
+    },
+    {
+      "text": "that change everything. The number one",
+      "start": 29.119,
+      "duration": 5.201
+    },
+    {
+      "text": "best practice. Give Clot a way to check",
+      "start": 31.519,
+      "duration": 6.241
+    },
+    {
+      "text": "its own work. Without verification,",
+      "start": 34.32,
+      "duration": 5.6
+    },
+    {
+      "text": "Claude produces plausible looking code",
+      "start": 37.76,
+      "duration": 4.4
+    },
+    {
+      "text": "that breaks on edge cases. With",
+      "start": 39.92,
+      "duration": 4.799
+    },
+    {
+      "text": "verification, it selfcorrects. Here's",
+      "start": 42.16,
+      "duration": 5.6
+    },
+    {
+      "text": "the pattern. Don't just say implement",
+      "start": 44.719,
+      "duration": 6.0
+    },
+    {
+      "text": "email validation. Say write validate",
+      "start": 47.76,
+      "duration": 5.04
+    },
+    {
+      "text": "email. Here are test cases.",
+      "start": 50.719,
+      "duration": 4.081
+    },
+    {
+      "text": "User@acample.com",
+      "start": 52.8,
+      "duration": 4.72
+    },
+    {
+      "text": "returns true. Invalid returns false.",
+      "start": 54.8,
+      "duration": 5.68
+    },
+    {
+      "text": "user at.com returns false. Run the tests",
+      "start": 57.52,
+      "duration": 6.24
+    },
+    {
+      "text": "after. For UI work, tell Claude to take",
+      "start": 60.48,
+      "duration": 4.959
+    },
+    {
+      "text": "a screenshot and compare it to the",
+      "start": 63.76,
+      "duration": 4.24
+    },
+    {
+      "text": "design. Paste the reference image right",
+      "start": 65.439,
+      "duration": 5.601
+    },
+    {
+      "text": "in. For bugs, say, \"Fix this. Run the",
+      "start": 68.0,
+      "duration": 5.84
+    },
+    {
+      "text": "test suite and verify it passes. Address",
+      "start": 71.04,
+      "duration": 5.439
+    },
+    {
+      "text": "root cause. Don't suppress the error.",
+      "start": 73.84,
+      "duration": 4.959
+    },
+    {
+      "text": "Always close the loop. Test it.",
+      "start": 76.479,
+      "duration": 5.201
+    },
+    {
+      "text": "Screenshot it. Verify it. The best",
+      "start": 78.799,
+      "duration": 5.761
+    },
+    {
+      "text": "workflow follows four phases. Explore,",
+      "start": 81.68,
+      "duration": 6.56
+    },
+    {
+      "text": "plan, code, commit. First, enter plan",
+      "start": 84.56,
+      "duration": 6.16
+    },
+    {
+      "text": "mode. Let Claude read files and",
+      "start": 88.24,
+      "duration": 5.12
+    },
+    {
+      "text": "understand the codebase. Ask questions.",
+      "start": 90.72,
+      "duration": 6.16
+    },
+    {
+      "text": "No changes yet. Second, create a plan.",
+      "start": 93.36,
+      "duration": 5.52
+    },
+    {
+      "text": "Press Ctrl G to edit the plan in your",
+      "start": 96.88,
+      "duration": 4.72
+    },
+    {
+      "text": "text editor before proceeding. Third,",
+      "start": 98.88,
+      "duration": 5.12
+    },
+    {
+      "text": "switch to normal mode. Implement against",
+      "start": 101.6,
+      "duration": 4.479
+    },
+    {
+      "text": "the plan. Have Claude write tests and",
+      "start": 104.0,
+      "duration": 4.96
+    },
+    {
+      "text": "run them. Fourth, commit. Let Claude",
+      "start": 106.079,
+      "duration": 5.121
+    },
+    {
+      "text": "create the commit and PR. When should",
+      "start": 108.96,
+      "duration": 4.72
+    },
+    {
+      "text": "you skip planning? If you can describe",
+      "start": 111.2,
+      "duration": 5.84
+    },
+    {
+      "text": "the diff in one sentence, just do it.",
+      "start": 113.68,
+      "duration": 5.439
+    },
+    {
+      "text": "Planning is for uncertain approaches and",
+      "start": 117.04,
+      "duration": 5.039
+    },
+    {
+      "text": "multifile changes. The more precise your",
+      "start": 119.119,
+      "duration": 4.721
+    },
+    {
+      "text": "instructions, the fewer corrections",
+      "start": 122.079,
+      "duration": 3.841
+    },
+    {
+      "text": "you'll need.",
+      "start": 123.84,
+      "duration": 5.119
+    },
+    {
+      "text": "Three rules. Scope the task. Don't say",
+      "start": 125.92,
+      "duration": 6.08
+    },
+    {
+      "text": "add test for food.",
+      "start": 128.959,
+      "duration": 5.36
+    },
+    {
+      "text": "Say write a test for food.py covering",
+      "start": 132.0,
+      "duration": 4.16
+    },
+    {
+      "text": "the edge case where the user is locked",
+      "start": 134.319,
+      "duration": 5.121
+    },
+    {
+      "text": "out. Avoid mocks.",
+      "start": 136.16,
+      "duration": 6.0
+    },
+    {
+      "text": "Reference existing patterns. Look at how",
+      "start": 139.44,
+      "duration": 4.72
+    },
+    {
+      "text": "hot dog widget is built. Follow that",
+      "start": 142.16,
+      "duration": 4.64
+    },
+    {
+      "text": "pattern for a calendar widget. Describe",
+      "start": 144.16,
+      "duration": 5.84
+    },
+    {
+      "text": "symptoms, not problems. Users report",
+      "start": 146.8,
+      "duration": 5.68
+    },
+    {
+      "text": "login fails after session timeout. Check",
+      "start": 150.0,
+      "duration": 5.36
+    },
+    {
+      "text": "the Oflow in source O, especially token",
+      "start": 152.48,
+      "duration": 6.24
+    },
+    {
+      "text": "refresh. Your claw.md file is your most",
+      "start": 155.36,
+      "duration": 6.4
+    },
+    {
+      "text": "powerful configuration tool. But most",
+      "start": 158.72,
+      "duration": 6.239
+    },
+    {
+      "text": "developers get it wrong. Keep it short.",
+      "start": 161.76,
+      "duration": 5.68
+    },
+    {
+      "text": "For every line, ask would removing this",
+      "start": 164.959,
+      "duration": 5.841
+    },
+    {
+      "text": "cause Claude to make mistakes. If Claude",
+      "start": 167.44,
+      "duration": 5.2
+    },
+    {
+      "text": "already does something correctly without",
+      "start": 170.8,
+      "duration": 4.32
+    },
+    {
+      "text": "the instruction, delete it. What to",
+      "start": 172.64,
+      "duration": 6.48
+    },
+    {
+      "text": "include? Commands. Claude can't guess.",
+      "start": 175.12,
+      "duration": 6.24
+    },
+    {
+      "text": "code style that differs from defaults,",
+      "start": 179.12,
+      "duration": 4.8
+    },
+    {
+      "text": "testing conventions, repo etiquette,",
+      "start": 181.36,
+      "duration": 5.599
+    },
+    {
+      "text": "environment quirks, what to cut,",
+      "start": 183.92,
+      "duration": 5.36
+    },
+    {
+      "text": "standard language conventions, detailed",
+      "start": 186.959,
+      "duration": 5.2
+    },
+    {
+      "text": "API docs, file by file descriptions,",
+      "start": 189.28,
+      "duration": 4.72
+    },
+    {
+      "text": "anything Claude can infer from reading",
+      "start": 192.159,
+      "duration": 4.561
+    },
+    {
+      "text": "the code. If Claude keeps ignoring a",
+      "start": 194.0,
+      "duration": 5.84
+    },
+    {
+      "text": "rule, your file is probably too long.",
+      "start": 196.72,
+      "duration": 5.519
+    },
+    {
+      "text": "Rules get lost in noise. The best",
+      "start": 199.84,
+      "duration": 4.8
+    },
+    {
+      "text": "results come from tight feedback loops.",
+      "start": 202.239,
+      "duration": 4.64
+    },
+    {
+      "text": "Know these shortcuts. Escape stops",
+      "start": 204.64,
+      "duration": 4.56
+    },
+    {
+      "text": "clawed midaction. Context preserved.",
+      "start": 206.879,
+      "duration": 5.121
+    },
+    {
+      "text": "Redirect instantly. Double escape opens",
+      "start": 209.2,
+      "duration": 5.2
+    },
+    {
+      "text": "the rewind menu. Restore code",
+      "start": 212.0,
+      "duration": 6.159
+    },
+    {
+      "text": "conversation or both. Slash clear resets",
+      "start": 214.4,
+      "duration": 6.24
+    },
+    {
+      "text": "context between unrelated tasks. Slash",
+      "start": 218.159,
+      "duration": 5.041
+    },
+    {
+      "text": "compact summarizes and free space.",
+      "start": 220.64,
+      "duration": 5.2
+    },
+    {
+      "text": "Critical rule. If you've corrected",
+      "start": 223.2,
+      "duration": 4.24
+    },
+    {
+      "text": "Claude more than twice on the same",
+      "start": 225.84,
+      "duration": 5.759
+    },
+    {
+      "text": "issue, stop clear. Write a better prompt",
+      "start": 227.44,
+      "duration": 6.079
+    },
+    {
+      "text": "from scratch. A clean session with a",
+      "start": 231.599,
+      "duration": 3.761
+    },
+    {
+      "text": "better prompt almost always beats a",
+      "start": 233.519,
+      "duration": 5.36
+    },
+    {
+      "text": "polluted one. Here's a power move. Use",
+      "start": 235.36,
+      "duration": 6.48
+    },
+    {
+      "text": "two clawed sessions for quality.",
+      "start": 238.879,
+      "duration": 5.28
+    },
+    {
+      "text": "The writer reviewer pattern. Session A",
+      "start": 241.84,
+      "duration": 5.039
+    },
+    {
+      "text": "implements the feature. Session B",
+      "start": 244.159,
+      "duration": 4.64
+    },
+    {
+      "text": "reviews it with fresh context. The",
+      "start": 246.879,
+      "duration": 4.241
+    },
+    {
+      "text": "reviewer won't be biased to what code it",
+      "start": 248.799,
+      "duration": 6.0
+    },
+    {
+      "text": "just wrote. Other patterns. One session",
+      "start": 251.12,
+      "duration": 5.839
+    },
+    {
+      "text": "writes tests. Another writes code to",
+      "start": 254.799,
+      "duration": 5.521
+    },
+    {
+      "text": "pass them. One explores. One implements.",
+      "start": 256.959,
+      "duration": 5.52
+    },
+    {
+      "text": "Git work trees keep each session fully",
+      "start": 260.32,
+      "duration": 4.72
+    },
+    {
+      "text": "isolated. Different branches, different",
+      "start": 262.479,
+      "duration": 5.361
+    },
+    {
+      "text": "context, zero interference. Five",
+      "start": 265.04,
+      "duration": 4.879
+    },
+    {
+      "text": "mistakes killing your results. The",
+      "start": 267.84,
+      "duration": 4.32
+    },
+    {
+      "text": "kitchen sync session. Mixing unrelated",
+      "start": 269.919,
+      "duration": 5.761
+    },
+    {
+      "text": "tasks pollutes context. Fix/cle clear",
+      "start": 272.16,
+      "duration": 6.479
+    },
+    {
+      "text": "between tasks. Correcting over and over",
+      "start": 275.68,
+      "duration": 5.6
+    },
+    {
+      "text": "after two failures. Start fresh. The",
+      "start": 278.639,
+      "duration": 5.761
+    },
+    {
+      "text": "bloated claude.md too long. Claude",
+      "start": 281.28,
+      "duration": 6.72
+    },
+    {
+      "text": "ignores half of it. Prune ruthlessly.",
+      "start": 284.4,
+      "duration": 6.32
+    },
+    {
+      "text": "The trust gap. Claude's output looks",
+      "start": 288.0,
+      "duration": 5.44
+    },
+    {
+      "text": "right but isn't tested. Always verify",
+      "start": 290.72,
+      "duration": 5.84
+    },
+    {
+      "text": "the infinite exploration. I",
+      "start": 293.44,
+      "duration": 5.52
+    },
+    {
+      "text": "unscoped research fills context. Use sub",
+      "start": 296.56,
+      "duration": 4.8
+    },
+    {
+      "text": "aents or scope narrowly. Eight",
+      "start": 298.96,
+      "duration": 4.72
+    },
+    {
+      "text": "practices. Verification loops. The",
+      "start": 301.36,
+      "duration": 5.04
+    },
+    {
+      "text": "four-phase workflow specific prompts.",
+      "start": 303.68,
+      "duration": 5.28
+    },
+    {
+      "text": "Lean claude.m MD course correction",
+      "start": 306.4,
+      "duration": 5.04
+    },
+    {
+      "text": "shortcuts. Parallel sessions avoiding",
+      "start": 308.96,
+      "duration": 5.04
+    },
+    {
+      "text": "antiatterns. Try one today. You'll feel",
+      "start": 311.44,
+      "duration": 4.24
+    },
+    {
+      "text": "the difference immediately. Subscribe",
+      "start": 314.0,
+      "duration": 3.84
+    },
+    {
+      "text": "for more Claude Code deep dives. Link in",
+      "start": 315.68,
+      "duration": 4.959
+    },
+    {
+      "text": "description.",
+      "start": 317.84,
+      "duration": 2.799
+    }
+  ],
+  "text": "In this video, verification loops that transform Claude's output. The four-phase workflow, context management secrets and the antipatterns killing your productivity. You've been using Claude code at maybe 20% of what it can actually do. The official docs have a line that stopped me cold. They call verification the single highest leverage practice for better results. Not better prompts, not bigger context windows. Verification. Here are eight practices that change everything. The number one best practice. Give Clot a way to check its own work. Without verification, Claude produces plausible looking code that breaks on edge cases. With verification, it selfcorrects. Here's the pattern. Don't just say implement email validation. Say write validate email. Here are test cases. User@acample.com returns true. Invalid returns false. user at.com returns false. Run the tests after. For UI work, tell Claude to take a screenshot and compare it to the design. Paste the reference image right in. For bugs, say, \"Fix this. Run the test suite and verify it passes. Address root cause. Don't suppress the error. Always close the loop. Test it. Screenshot it. Verify it. The best workflow follows four phases. Explore, plan, code, commit. First, enter plan mode. Let Claude read files and understand the codebase. Ask questions. No changes yet. Second, create a plan. Press Ctrl G to edit the plan in your text editor before proceeding. Third, switch to normal mode. Implement against the plan. Have Claude write tests and run them. Fourth, commit. Let Claude create the commit and PR. When should you skip planning? If you can describe the diff in one sentence, just do it. Planning is for uncertain approaches and multifile changes. The more precise your instructions, the fewer corrections you'll need. Three rules. Scope the task. Don't say add test for food. Say write a test for food.py covering the edge case where the user is locked out. Avoid mocks. Reference existing patterns. Look at how hot dog widget is built. Follow that pattern for a calendar widget. Describe symptoms, not problems. Users report login fails after session timeout. Check the Oflow in source O, especially token refresh. Your claw.md file is your most powerful configuration tool. But most developers get it wrong. Keep it short. For every line, ask would removing this cause Claude to make mistakes. If Claude already does something correctly without the instruction, delete it. What to include? Commands. Claude can't guess. code style that differs from defaults, testing conventions, repo etiquette, environment quirks, what to cut, standard language conventions, detailed API docs, file by file descriptions, anything Claude can infer from reading the code. If Claude keeps ignoring a rule, your file is probably too long. Rules get lost in noise. The best results come from tight feedback loops. Know these shortcuts. Escape stops clawed midaction. Context preserved. Redirect instantly. Double escape opens the rewind menu. Restore code conversation or both. Slash clear resets context between unrelated tasks. Slash compact summarizes and free space. Critical rule. If you've corrected Claude more than twice on the same issue, stop clear. Write a better prompt from scratch. A clean session with a better prompt almost always beats a polluted one. Here's a power move. Use two clawed sessions for quality. The writer reviewer pattern. Session A implements the feature. Session B reviews it with fresh context. The reviewer won't be biased to what code it just wrote. Other patterns. One session writes tests. Another writes code to pass them. One explores. One implements. Git work trees keep each session fully isolated. Different branches, different context, zero interference. Five mistakes killing your results. The kitchen sync session. Mixing unrelated tasks pollutes context. Fix/cle clear between tasks. Correcting over and over after two failures. Start fresh. The bloated claude.md too long. Claude ignores half of it. Prune ruthlessly. The trust gap. Claude's output looks right but isn't tested. Always verify the infinite exploration. I unscoped research fills context. Use sub aents or scope narrowly. Eight practices. Verification loops. The four-phase workflow specific prompts. Lean claude.m MD course correction shortcuts. Parallel sessions avoiding antiatterns. Try one today. You'll feel the difference immediately. Subscribe for more Claude Code deep dives. Link in description.",
+  "word_count": 698,
+  "entry_count": 122,
+  "time_taken": 3.449
+}
